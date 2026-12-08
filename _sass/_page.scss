@@ -700,6 +700,17 @@
     border-radius: 999px;
   }
 
+  /* A standout distinction: the badge's gold carried onto the whole card. */
+  .cv-entry--featured {
+    background: mix(#fff, $warning-color, 94%);
+    border-color: mix(#fff, $warning-color, 60%);
+    border-left: 4px solid $warning-color;
+
+    .cv-entry__title {
+      font-size: $type-size-4;
+    }
+  }
+
   .cv-roles,
   .cv-dates {
     display: flex;
